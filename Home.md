@@ -4,7 +4,7 @@ The page describes the project status of **Resstr**, a simple reservation and st
 
 ## Contents:
 
-### Requirement Specification
+[Requirement Specification](https://github.com/silveride/ResStr/wiki/Requirement-Specification)
 
 ### Design Model
 
