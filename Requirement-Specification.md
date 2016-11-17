@@ -1,3 +1,5 @@
+[Back To MainPage](https://github.com/silveride/ResStr/wiki)
+
 ## Purpose
 
 The document describes the requirement specification for the ResStr product up until the present iteration. The document provides an overview of the product under development and lists the functional and technical requirements of the product. The document also lists any limitations or assumptions made during the specification.
@@ -11,3 +13,6 @@ ReStr differs from other systems by its ease in usage.
 ## Function Specifications
 
 001 
+
+
+[Back To MainPage](https://github.com/silveride/ResStr/wiki)
